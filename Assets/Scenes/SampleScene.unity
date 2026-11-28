@@ -4862,6 +4862,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 313d6503a605091448608df4fc386544, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  status: {fileID: 2106298035}
+  message: {fileID: 726354368}
+  buttonHost: {fileID: 1098880047}
+  buttonPlayClient: {fileID: 1730527753}
+  buttonServer: {fileID: 1971306338}
+  buttonShutdown: {fileID: 643202239}
+  IPAddress: {fileID: 1306717222}
+  port: {fileID: 456885553}
+  playerName: {fileID: 55036115}
 --- !u!1 &1971306337
 GameObject:
   m_ObjectHideFlags: 0
